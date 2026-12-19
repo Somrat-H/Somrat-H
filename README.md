@@ -1,25 +1,17 @@
-### Hi there 👋
+### Hi, I'm Md. Somrat Hossain 👋
 
-### I'm MD. Somrat Hossain
+Flutter developer with 3+ years of professional experience building and publishing Android & iOS apps from a single Dart codebase. Based in Dhaka, Bangladesh, working remotely with international clients.
 
-- I’m currently working on Flutter(Dart).
+**What I build**
+- Production mobile apps across e-commerce, EV charging and accident-desk products, among 10+ shipped
+- Firebase (Auth, Firestore, FCM, Crashlytics), REST API integration
+- Payment gateway integration and Google Maps
+- Clean Architecture / MVVM, Hive & SQLite local storage
+- App Store and Google Play publishing, updates and store-review fixes
 
-#### Find me on
+**Stack**
+Flutter · Dart · Firebase · REST APIs · Hive · SQLite · Git · Go · Java
 
-<div id="badges">
-  <a href="https://www.facebook.com/profile.php?id=100012152802989">
-    <img src="https://img.shields.io/badge/Facebook-blue?style=for-the-badge&logo=facebook&logoColor=white" alt="Github Badge"/>
-  </a>
-  <a href="https://github.com/Somrat-H">
-    <img src="https://img.shields.io/badge/Github-black?style=for-the-badge&logo=github&logoColor=white" alt="Facebook Badge"/>
-  </a>
-  <a href="https://www.instagram.com/somrat_132/">
-    <img src="https://img.shields.io/badge/Instragram-orange?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram Badge"/>
-  </a>
-</div>
-
-<img src="https://komarev.com/ghpvc/?username=your-github-Somrat-H&style=flat-square&color=blue" alt=""/>
-
-    
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Somrat-H&layout=compact)
-
+**Find me**
+- LinkedIn: https://www.linkedin.com/in/somrat-h/
+- Open to remote Flutter roles and freelance app projects — message me on LinkedIn.
